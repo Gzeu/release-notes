@@ -1,0 +1,14 @@
+{
+  "name": "release-notes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Conventional-commit changelog and semantic version generator.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
