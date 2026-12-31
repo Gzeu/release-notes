@@ -65,3 +65,13 @@ npm test
 ## License
 
 MIT — see [LICENSE](LICENSE). Security policy: [SECURITY.md](SECURITY.md).
+
+---
+
+## Related local-first tools
+
+- [semver-check](https://github.com/Gzeu/semver-check)
+- [commit-guard](https://github.com/Gzeu/commit-guard)
+- [markdown-lint](https://github.com/Gzeu/markdown-lint)
+
+Built as part of the local-first, zero-dependency toolkit family: deterministic CLI + browser workbench, no accounts or API keys.
